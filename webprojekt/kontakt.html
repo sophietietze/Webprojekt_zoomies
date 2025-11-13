@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zoomies – Kontakt</title>
+  <link rel="stylesheet" href="kontakt.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="contact-container">
+    <header>
+      <div class="logo">
+        <img src="logo.png" alt="Zoomies Logo" />
+        <br>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#" class="active">HOME</a> </li>
+          <li><a href="#">SHOP</a></li>
+          <li><a href="#">ADOPT</a></li>
+          <li><a href="http://127.0.0.1:3000/kontakt.html?serverWindowId=8fb346f0-6c7c-4ce5-b281-c99f2fcc55d2#">KONTAKT</a></li>
+        </ul>
+        <div class="icons">
+        <span><a href="http://127.0.0.1:3000/login.html?serverWindowId=8fb346f0-6c7c-4ce5-b281-c99f2fcc55d2" class="active">👤</a> </span>
+        <span><a href="http://127.0.0.1:3000/login.html?serverWindowId=8fb346f0-6c7c-4ce5-b281-c99f2fcc55d2" class="active">❤️</a> </span>
+        <span><a href="http://127.0.0.1:3000/warenkorb.html?serverWindowId=8fb346f0-6c7c-4ce5-b281-c99f2fcc55d2" class="active">🛒</a> </span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="kontakt">
+        <h1>Kontakt</h1>
+
+        <div class="kontakt-content">
+          <div class="info">
+            <p>Bei Fragen oder Wünschen können Sie mich anrufen oder per Formular anschreiben.</p>
+            <p><strong>Sophie Tietze</strong><br>
+              E-Mail: <a href="mailto:st109@hdm-stuttgart.com">st109@hdm-stuttgart.com</a>
+            </p>
+            <img src="hund-katze.png" alt="Hund und Katze" class="tiere" />
+          </div>
+
+          <form>
+            <label for="name">Name*</label>
+            <input type="text" id="name" placeholder="Vor-, Nachname" required>
+
+            <label for="email">E-Mail*</label>
+            <input type="email" id="email" placeholder="E-Mail" required>
+
+            <label for="nachricht">Nachricht eingeben*</label>
+            <textarea id="nachricht" placeholder="Schreiben Sie Ihre Anfrage" required></textarea>
+
+            <button type="submit">Einreichen</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zoomies – Warenkorb</title>
+  <link rel="stylesheet" href="warenkorb.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="cart-container">
+    <header>
+      <div class="top-bar">
+        <p><strong>Feed good. Feel good.</strong> <br>
+          Being mindful with your order means fewer returns and less shipping – 
+          a small step for you, a big win for all.
+        </p>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#" class="active">HOME</a></li>
+          <li><a href="#">SHOP</a></li>
+          <li><a href="#">ADOPT</a></li>
+          <li><a href="#">KONTAKT</a></li>
+        </ul>
+        <div class="icons">
+        <span><a href="http://127.0.0.1:3000/login.html?serverWindowId=8fb346f0-6c7c-4ce5-b281-c99f2fcc55d2" class="active">👤</a> </span>
+        <span><a href="http://127.0.0.1:3000/wunschzettel.html?serverWindowId=048fe8df-6446-45ab-8ff7-88675f5a7b84" class="active">❤️</a> </span>
+        <span><a href="http://127.0.0.1:3000/warenkorb.html?serverWindowId=8fb346f0-6c7c-4ce5-b281-c99f2fcc55d2" class="active">🛒</a> </span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="warenkorb">
+        <h2>Warenkorb (Artikel)</h2>
+        <p class="versand">📦 Versandt durch Zoomies<br><small>Do., 30.10.</small></p>
+
+        <div class="item">
+          <img src="trockenfutter.png" alt="Trockenfutter Pute">
+          <div class="details">
+            <h3>Trockenfutter – Pute</h3>
+            <p><strong>9,99 €</strong><br>Gewicht: 250g</p>
+            <p class="wishlist"><a href="http://127.0.0.1:3000/wunschzettel.html?serverWindowId=048fe8df-6446-45ab-8ff7-88675f5a7b84" class="active"> 🩷 Auf dem Wunschzettel </a> </p>
+          </div>
+          <div class="actions">
+            <select>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+            <button class="remove">✕</button>
+          </div>
+        </div>
+
+        <hr>
+
+        <div class="item">
+          <img src="nassfutter.png" alt="Nassfutter Hähnchen">
+          <div class="details">
+            <h3>Nassfutter – Hähnchen</h3>
+            <p><strong>9,99 €</strong><br>Gewicht: 250g</p>
+            <p class="wishlist">♡ Auf dem Wunschzettel</p>
+          </div>
+          <div class="actions">
+            <select>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+            <button class="remove">✕</button>
+          </div>
+        </div>
+
+        <hr>
+
+        <div class="item">
+          <img src="trockenfutter.png" alt="Trockenfutter Rind">
+          <div class="details">
+            <h3>Trockenfutter – Rind</h3>
+            <p><strong>9,99 €</strong><br>Gewicht: 250g</p>
+            <p class="wishlist">♡ Auf dem Wunschzettel</p>
+          </div>
+          <div class="actions">
+            <select>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+            <button class="remove">✕</button>
+          </div>
+        </div>
+
+        <p class="hinweis">❗ Artikel im Warenkorb werden nicht reserviert.</p>
+
+        <div class="summary">
+          <div class="row"><span>Zwischensumme</span><span>29,97 €</span></div>
+          <div class="row"><span>Lieferung</span><span>0,00 €</span></div>
+          <div class="total"><span>Gesamtsumme inkl. MwSt.</span><span>29,97 €</span></div>
+
+          <button class="checkout">Zur Kasse</button>
+
+          <div class="donate">
+            <img src="cat.png" alt="Katze">
+            <div>
+              <p>Spende jetzt Luckys Lieblings Zoomie – eine Packung Trockenfutter – Rind</p>
+              <button class="donate-btn">Spenden</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f6eedf;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+.logo {
+  width: 130px;
+  margin-bottom: 4px;
+}
+
+.tagline {
+  color: #c45a2b;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.login-box {
+  background-color: #f3c589;
+  border-radius: 20px;
+  padding: 40px 30px 60px;
+  width: 330px;
+  position: relative;
+}
+
+.login-box h2 {
+  color: #c45a2b;
+  margin-bottom: 5px;
+}
+
+.welcome {
+  font-size: 14px;
+  font-weight: 500;
+  color: #3d2a1a;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  font-weight: 600;
+  color: #3d2a1a;
+  margin: 10px 0 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  background-color: #c45a2b;
+  color: #fff;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #f6eedf;
+}
+
+.forgot-password {
+  display: block;
+  text-align: right;
+  color: #e88a64;
+  font-size: 13px;
+  margin-top: 5px;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 20px;
+  color: #3d2a1a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.or {
+  margin: 25px 0 10px;
+  font-size: 13px;
+  color: #3d2a1a;
+}
+
+.social-login {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.social-btn {
+  background-color: #c45a2b;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.register {
+  font-size: 13px;
+  color: #3d2a1a;
+}
+
+.register a {
+  color: #c45a2b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cat-img {
+  position: absolute;
+  right: 10px;
+  bottom: -40px;
+  width: 90px;
+}

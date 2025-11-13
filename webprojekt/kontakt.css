@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff8e8;
+  color: #a34725;
+}
+
+.contact-container {
+  background-color: #fcd9a3;
+  margin: 40px auto;
+  border-radius: 20px;
+  max-width: 900px;
+  padding: 30px 50px;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 80px;
+}
+
+.tagline {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #b35228;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a34725;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+nav a.active {
+  background-color: #c6592f;
+  color: #fff;
+}
+
+.icons span {
+  margin-left: 10px;
+  font-size: 1.2rem;
+}
+
+/* MAIN */
+.kontakt {
+  margin-top: 40px;
+}
+
+.kontakt h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #b55228;
+  margin-bottom: 30px;
+}
+
+.kontakt-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.info {
+  flex: 1;
+  min-width: 250px;
+  color: #a34725;
+}
+
+.info p {
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.info a {
+  color: #b55228;
+  text-decoration: none;
+}
+
+.info a:hover {
+  text-decoration: underline;
+}
+
+.tiere {
+  width: 150px;
+  margin-top: 10px;
+}
+
+/* FORM */
+form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 600;
+  color: #662c15;
+}
+
+input, textarea {
+  background-color: #c6592f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #f2d4c0;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+  border-radius: 20px;
+}
+
+button {
+  background-color: white;
+  border: none;
+  color: #a34725;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #f5c48d;
+}

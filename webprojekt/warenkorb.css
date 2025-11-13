@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff8e8;
+  font-family: "Poppins", sans-serif;
+  color: #542d1e;
+}
+
+.cart-container {
+  background-color: #fcd9a3;
+  margin: 40px auto;
+  border-radius: 20px;
+  max-width: 900px;
+  padding: 20px 40px;
+}
+
+/* --- HEADER --- */
+.top-bar {
+  background-color: #fdd699;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #a34725;
+  font-weight: 600;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+nav a.active {
+  background-color: #c6592f;
+  color: #fff;
+}
+
+.icons span {
+  font-size: 1.2rem;
+  margin-left: 10px;
+}
+
+/* --- WARENKORB --- */
+.warenkorb h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #a34725;
+}
+
+.versand {
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff2dc;
+  border-radius: 20px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+}
+
+.item img {
+  width: 70px;
+  border-radius: 10px;
+}
+
+.details {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.details h3 {
+  color: #a34725;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.details p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.wishlist {
+  font-size: 0.85rem;
+  color: #a34725;
+  margin-top: 5px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actions select {
+  border: 2px solid #a34725;
+  border-radius: 5px;
+  padding: 5px;
+  background: #fff8e8;
+}
+
+.remove {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #a34725;
+}
+
+/* --- SUMMARY --- */
+.hinweis {
+  font-size: 0.85rem;
+  margin: 15px 0;
+}
+
+.summary {
+  background-color: #fcd19b;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+.summary .row,
+.summary .total {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+
+.total {
+  border-top: 2px solid #a34725;
+  font-weight: 700;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+.checkout {
+  background-color: #c6592f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 0;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.checkout:hover {
+  background-color: #a34725;
+}
+
+.donate {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.donate img {
+  width: 60px;
+}
+
+.donate-btn {
+  background-color: #c6592f;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.donate-btn:hover {
+  background-color: #a34725;
+}
